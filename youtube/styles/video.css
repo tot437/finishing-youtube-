@@ -1,0 +1,197 @@
+.video-contaner {
+    font-family: roboto, arial;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 16px;
+    row-gap: 40px;
+}
+
+@media(max-width:750px) {
+    .video-contaner {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media(min-width:750px) and (max-width:999px) {
+    .video-contaner {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+
+@media(min-width:1000px) {
+    .video-contaner {
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+    }
+}
+
+.thumbnail-row1,
+.thumbnail-row2,
+.thumbnail-row3,
+.thumbnail-row4,
+.thumbnail-row5,
+.thumbnail-row6,
+.thumbnail-row7,
+.thumbnail-row8,
+.thumbnail-row9,
+.thumbnail-row10,
+.thumbnail-row11,
+.thumbnail-row12 {
+    margin-bottom: 8px;
+    position: relative;
+}
+
+.video-title {
+    width: 180px;
+    display: block;
+    margin-top: 0px;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 20px;
+    margin-bottom: 10px;
+}
+
+.video-preview2 .video-title {
+    width: 280px;
+}
+
+.video-auther,
+.video-stats {
+    display: block;
+}
+
+.video-preview1,
+.video-preview2,
+.video-preview3,
+.video-preview4,
+.video-preview5,
+.video-preview6,
+.video-preview7,
+.video-preview8,
+.video-preview9,
+.video-preview10,
+.video-preview11,
+.video-preview12 {
+    width: 300px;
+    display: inline-block;
+    vertical-align: top;
+    margin-right: 15px;
+}
+
+.ph6,
+.ph2,
+.ph4,
+.ph3,
+.ph4,
+.ph5,
+.ph1,
+.ph7,
+.ph8,
+.ph9,
+.ph10,
+.ph11,
+.ph12 {
+    width: 100%;
+}
+
+.video-info-graid1,
+.video-info-graid2,
+.video-info-graid3,
+.video-info-graid4,
+.video-info-graid5,
+.video-info-graid6,
+.video-info-graid7,
+.video-info-graid8,
+.video-info-graid9,
+.video-info-graid10,
+.video-info-graid11,
+.video-info-graid12 {
+    display: grid;
+    grid-template-columns: 50px 1fr;
+}
+
+.profile-picther1,
+.profile-picther2,
+.profile-picther3,
+.profile-picther4,
+.profile-picther5,
+.profile-picther6,
+.profile-picther7,
+.profile-picther8,
+.profile-picther9,
+.profile-picther10,
+.profile-picther11,
+.profile-picther12 {
+    width: 36px;
+    border-radius: 50%;
+}
+
+.video-info1,
+.video-info2,
+.video-info3,
+.video-info4,
+.video-info5,
+.video-info6,
+.video-info7,
+.video-info8,
+.video-info9,
+.video-info10,
+.video-info11,
+.video-info12 {
+    margin-bottom: 12px;
+    margin-bottom: 0px;
+}
+
+.video-auther1,
+.video-auther2,
+.video-auther3,
+.video-auther4,
+.video-auther5,
+.video-auther6,
+.video-auther7,
+.video-auther8,
+.video-auther9,
+.video-auther10,
+.video-auther11,
+.video-auther12 {
+    color: rgb(96, 96, 96);
+}
+
+.video-stats1,
+.video-stats2,
+.video-stats3,
+.video-stats4,
+.video-stats5,
+.video-stats6,
+.video-stats7,
+.video-stats8,
+.video-stats9,
+.video-stats10,
+.video-stats11,
+.video-stats12 {
+    font-size: 12px;
+    color: rgb(96, 96, 96);
+}
+
+.video-time1,
+.video-time2,
+.video-time3,
+.video-time4,
+.video-time5,
+.video-time6,
+.video-time7,
+.video-time8,
+.video-time9,
+.video-time10,
+.video-time11,
+.video-time12 {
+    font-family: roboto, arial;
+    font-size: 12px;
+    font-weight: 500;
+    padding: 4px;
+    border-radius: 2px;
+    background-color: black;
+    color: white;
+    position: absolute;
+    bottom: 8px;
+    right: 5px;
+}

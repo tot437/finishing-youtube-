@@ -1,0 +1,32 @@
+.slidebar {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    top: 56px;
+    background-color: white;
+    width: 72px;
+    z-index: 200;
+    padding-top: 5px;
+}
+
+.slidebar-link {
+    height: 98px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.slidebar-link::hover {
+    background-color: rgb(235, 235, 235);
+}
+
+.slidebar-link img {
+    height: 24px;
+    margin-bottom: 4px;
+}
+
+.slidebar-link div {
+    font-family: roboto, arial;
+    font-size: 10px;
+}
